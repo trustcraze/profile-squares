@@ -1,0 +1,211 @@
+{
+    "about": [
+        {
+            "date": "today",
+            "message": "Building my main project \u2014 one commit at a time"
+        },
+        {
+            "date": "this week",
+            "message": "Learning in public and shipping small tools"
+        },
+        {
+            "date": "2026",
+            "message": "Automating the boring parts with Python"
+        },
+        {
+            "date": "background",
+            "message": "Your degree \u00b7 your languages \u00b7 your background"
+        }
+    ],
+    "brand": "Your Brand",
+    "colors": {
+        "dark": {
+            "avatarShades": [
+                "#161B22",
+                "#0B2E1B",
+                "#0E4429",
+                "#006D32",
+                "#1B8A3A",
+                "#26A641",
+                "#39D353"
+            ],
+            "border": "#30363D",
+            "card": "#0D1117",
+            "secondary": "#8B949E",
+            "squares": [
+                "#161B22",
+                "#0E4429",
+                "#006D32",
+                "#26A641",
+                "#39D353"
+            ],
+            "text": "#E6EDF3"
+        },
+        "light": {
+            "avatarShades": [
+                "#EBEDF0",
+                "#C6F3CE",
+                "#9BE9A8",
+                "#65D57C",
+                "#40C463",
+                "#30A14E",
+                "#216E39"
+            ],
+            "border": "#D0D7DE",
+            "card": "#FFFFFF",
+            "secondary": "#656D76",
+            "squares": [
+                "#EBEDF0",
+                "#9BE9A8",
+                "#40C463",
+                "#30A14E",
+                "#216E39"
+            ],
+            "text": "#1F2328"
+        }
+    },
+    "fullName": "Your Name",
+    "links": [
+        {
+            "label": "GitHub",
+            "mark": "GH",
+            "url": "https://github.com/your-username"
+        },
+        {
+            "label": "Website",
+            "mark": "Web",
+            "url": "https://example.com"
+        },
+        {
+            "label": "LinkedIn",
+            "mark": "in",
+            "url": "https://www.linkedin.com/in/your-username"
+        },
+        {
+            "label": "Twitter",
+            "mark": "X",
+            "url": "https://x.com/your-username"
+        }
+    ],
+    "location": "Your City, Your Country",
+    "name": "YOURNAME",
+    "projects": [
+        {
+            "description": "Your flagship project \u2014 what it does and who it helps, in one line.",
+            "language": "Python",
+            "name": "Project One",
+            "tags": [
+                "Open Source",
+                "CLI"
+            ],
+            "url": "https://github.com/your-username/project-one"
+        },
+        {
+            "description": "Another thing you built and are proud of. Keep it short and concrete.",
+            "language": "JavaScript",
+            "name": "Project Two",
+            "tags": [
+                "Web",
+                "Tool"
+            ],
+            "url": "https://github.com/your-username/project-two"
+        },
+        {
+            "description": "A smaller experiment, a course project, or a community contribution.",
+            "language": "HTML",
+            "name": "Project Three",
+            "tags": [
+                "Experiment"
+            ],
+            "url": "https://github.com/your-username/project-three"
+        },
+        {
+            "description": "Your blog, portfolio, channel, or anything else worth a click.",
+            "language": "Web",
+            "name": "Project Four",
+            "tags": [
+                "Portfolio"
+            ],
+            "url": "https://example.com"
+        }
+    ],
+    "role": "Your Role \u00b7 Your Craft",
+    "stack": [
+        {
+            "items": [
+                {
+                    "label": "Python",
+                    "mark": "Py"
+                },
+                {
+                    "label": "JavaScript",
+                    "mark": "JS"
+                },
+                {
+                    "label": "HTML5",
+                    "mark": "H5"
+                },
+                {
+                    "label": "CSS3",
+                    "mark": "C3"
+                },
+                {
+                    "label": "Node.js",
+                    "mark": "Nd"
+                },
+                {
+                    "label": "Git",
+                    "mark": "Gt"
+                },
+                {
+                    "label": "Linux",
+                    "mark": "Lx"
+                },
+                {
+                    "label": "SQL",
+                    "mark": "SQ"
+                }
+            ],
+            "title": "01 \u00b7 Languages & Core"
+        },
+        {
+            "items": [
+                {
+                    "label": "GitHub",
+                    "mark": "GH"
+                },
+                {
+                    "label": "GH Actions",
+                    "mark": "GA"
+                },
+                {
+                    "label": "Docker",
+                    "mark": "Dk"
+                },
+                {
+                    "label": "VS Code",
+                    "mark": "VS"
+                },
+                {
+                    "label": "Figma",
+                    "mark": "Fg"
+                },
+                {
+                    "label": "FFmpeg",
+                    "mark": "FF"
+                },
+                {
+                    "label": "REST APIs",
+                    "mark": "API"
+                },
+                {
+                    "label": "Markdown",
+                    "mark": "Md"
+                }
+            ],
+            "title": "02 \u00b7 Tools & Platforms"
+        }
+    ],
+    "tagline": "$ whoami  ->  building things that ship",
+    "username": "your-username"
+}
