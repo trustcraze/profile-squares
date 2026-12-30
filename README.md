@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/logo.png" width="120" alt="Trustcraze logo"></p>
+
 # profile-squares
 
 **An animated GitHub profile README built entirely from contribution squares** — your photo portrait, pixel name, git-log about, tech stack, live stats, languages and streak, projects and links. Light + dark themes, daily auto-update via GitHub Actions, zero dependencies: pure Python standard library.
